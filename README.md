@@ -62,7 +62,7 @@
 
 ### 方式 A：安装包 / 便携版（推荐）
 
-到 `https://github.com/ACDVL01/BlueberryDocBox/releases` 下载：
+到 [Releases](https://github.com/ACDVL01/-DocBox/releases) 下载：
 
 - `蓝莓DocBox安装包_v0.1.0.exe` —— 安装到 Program Files，带开始菜单与桌面快捷方式，可正常卸载。
 - `蓝莓DocBox` 文件夹 —— 便携版，解压后双击 `蓝莓DocBox.exe` 即可。
@@ -74,8 +74,8 @@
 需要 Windows + Python 3.10 以上（开发验证为 Python 3.13）：
 
 ```bat
-git clone https://github.com/ACDVL01/BlueberryDocBox.git
-cd BlueberryDocBox
+git clone https://github.com/ACDVL01/-DocBox.git
+cd "./-DocBox"
 py -3 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe main.py
