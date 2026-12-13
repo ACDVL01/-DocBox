@@ -64,8 +64,8 @@
 
 到 [Releases](https://github.com/ACDVL01/-DocBox/releases) 下载：
 
-- `蓝莓DocBox安装包_v0.1.0.exe` —— 安装到 Program Files，带开始菜单与桌面快捷方式，可正常卸载。
-- `蓝莓DocBox` 文件夹 —— 便携版，解压后双击 `蓝莓DocBox.exe` 即可。
+- `LanmeiDocBox-Setup-v0.1.0.exe` —— 安装到 Program Files，带开始菜单与桌面快捷方式，可正常卸载。
+- `LanmeiDocBox-Portable-v0.1.0.zip` —— 便携版，解压后双击 `蓝莓DocBox.exe` 即可。
 
 安装包里已带 ImageMagick、pdfcpu、pngquant、oxipng；**没有带 ffmpeg**。
 
