@@ -1,0 +1,6 @@
+# 运行依赖
+PySide6-Essentials>=6.7,<7
+Pillow>=10.0
+# PyMuPDF 为 AGPL-3.0，本项目因此采用 AGPL-3.0。
+# 新版本可能顺带安装版面分析相关的可选包；打包时 build/trim.py 会将其裁掉。
+PyMuPDF>=1.24

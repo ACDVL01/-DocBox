@@ -1,0 +1,10 @@
+"""外部工具二进制放这里。
+
+需要的工具见 README 说明：
+  magick.exe  — ImageMagick 便携版 Q16 x64
+  pdfcpu.exe  — pdfcpu Windows 版
+  （后续）exiftool.exe / pngquant.exe / oxipng.exe
+
+注意：ImageMagick 便携版解压后要把文件平铺到本目录，
+保证 magick.exe 直接位于 bin/ 下，而不是 bin/ImageMagick-7.x.x/magick.exe。
+"""

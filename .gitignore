@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 测试与类型检查
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 运行期产物
+logs/
+output/
+toolbox.ini
+selftest.txt
+build_log.txt
+
+# 打包产物（保留 build/ 下的脚本本身）
+build/toolbox/
+build/*.pkg
+build/*.bak
+dist/
+*.exe
+
+# 外部工具二进制：体积大且各自有许可证，不入库
+# 使用者按 bin/_把外部工具放这里.txt 的说明自行下载
+bin/*
+!bin/_把外部工具放这里.txt
+
+# 界面设计预览截图（正式截图放在 docs/screenshots/）
+.preview/
+
+# IDE 与系统文件
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

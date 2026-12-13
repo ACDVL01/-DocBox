@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# 测试
+pytest>=8.0
+
+# 打包（生成安装包还需要 Inno Setup 7，见 docs/BUILD.md）
+PyInstaller>=6.0
